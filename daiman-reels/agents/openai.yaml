@@ -1,0 +1,5 @@
+interface:
+  display_name: "DAIMAN Reels"
+  short_description: "Три уровня монтажа Reels с твоим фирменным цветом"
+  brand_color: "#236BEB"
+  default_prompt: "Смонтируй это видео с помощью $daiman-reels. Если стиль ещё не настроен, помоги выбрать уровень монтажа и цвет."
